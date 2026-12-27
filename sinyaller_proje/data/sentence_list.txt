@@ -1,0 +1,40 @@
+S01	Bugün hava çok güzel ve açık.
+S02	Küçük çocuk bahçede futbol oynuyor.
+S03	Şu karşıdaki evin kapısı açık kalmış.
+S04	Öğleden sonra kütüphaneye gideceğiz.
+S05	Gözlerini kapat ve derin bir nefes al.
+S06	İstanbul'a giden tren biraz gecikti.
+S07	Sabah kahvaltıda peynir ve zeytin yedim.
+S08	Çiçekleri her gün düzenli olarak sula.
+S09	Yarın sabah erken kalkmamız gerekiyor.
+S10	Bu şiirin anlamını bana açıklar mısın?
+S11	Küçük kedi pencerenin önünde uyuyor.
+S12	Öğretmen sınıfta yeni bir konu anlattı.
+S13	Şehir merkezinde trafik çok yoğundu.
+S14	Gece boyunca ince bir yağmur yağdı.
+S15	Kardeşim bana güzel bir kitap hediye etti.
+S16	Mutfağın ışığını açık bırakmışsın.
+S17	Dün akşam ailecek güzel bir yemek yedik.
+S18	Bu yolu takip edersen müzeye ulaşırsın.
+S19	Yaz tatilinde köye gitmeyi planlıyoruz.
+S20	Sesimi duyabiliyor musun, biraz daha yaklaş.
+S21	Küçük bir hata büyük sorunlara yol açabilir.
+S22	Çocuklar parkta neşeyle koşuyordu.
+S23	Öğle yemeğinde sıcak bir çorba içtim.
+S24	Şemsiyeni yanına al, yağmur yağabilir.
+S25	Güzel bir gelecek için çok çalışmalıyız.
+S26	Bu şarkının sözleri çok anlamlıymış.
+S27	Kırlangıçlar baharın gelişini müjdeliyor.
+S28	Öğrenciler sınav için sabırla çalıştı.
+S29	Ihlamur çayı boğaz ağrısına iyi gelir.
+S30	Şu ağacın gölgesinde biraz dinlenelim.
+S31	Yağmurdan sonra toprak mis gibi kokuyordu.
+S32	Küçük bir çocuk annesine el salladı.
+S33	Üzümleri sepete özenle yerleştirdik.
+S34	Gökyüzünde süzülen kuşları izliyorduk.
+S35	Şiir yazmak sabır ve hayal gücü ister.
+S36	Öğleden sonra hava aniden soğudu.
+S37	Çalışma masamın üstü dağınık görünüyor.
+S38	Jandarma köy yolunda nöbet tutuyordu.
+S39	Güzel kokular mutfağa yayılmıştı.
+S40	Sözlerini dikkatle dinledim ve not aldım.

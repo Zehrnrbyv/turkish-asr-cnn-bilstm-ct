@@ -1,0 +1,111 @@
+﻿dosya,split,kosul,ref,hyp,cer,wer
+spk01_noise_near_normal_S01.wav,test_cond,noise,bugün hava çok güzel ve açık,bugün hava çok güzel ve açık,0.0,0.0
+spk01_noise_near_normal_S02.wav,test_cond,noise,küçük çocuk bahçede futbol oynuyor,küçük çocuk bahçede futbol oynuyor,0.0,0.0
+spk01_noise_near_normal_S03.wav,test_cond,noise,şu karşıdaki evin kapısı açık kalmış,şu karşıdaki evin kapısı açık kalmış,0.0,0.0
+spk01_noise_near_normal_S04.wav,test_cond,noise,öğleden sonra kütüphaneye gideceğiz,öğleden sonra kütüphaneye gideceğiz,0.0,0.0
+spk01_noise_near_normal_S05.wav,test_cond,noise,gözlerini kapat ve derin bir nefes al,gözlerini kapat ve derin bir nefes al,0.0,0.0
+spk01_noise_near_normal_S06.wav,test_cond,noise,istanbul a giden tren biraz gecikti,istanbul a giden tren biraz gedikti,0.02857142857142857,0.16666666666666666
+spk01_noise_near_normal_S07.wav,test_cond,noise,sabah kahvaltıda peynir ve zeytin yedim,sabah kahvaltıda peynir ve zeytin yedim,0.0,0.0
+spk01_noise_near_normal_S08.wav,test_cond,noise,çiçekleri her gün düzenli olarak sula,çiçekleri her gün düzenli olarak sula,0.0,0.0
+spk01_noise_near_normal_S09.wav,test_cond,noise,yarın sabah erken kalkmamız gerekiyor,yarın sabah erken kalkmamız gerekiyor,0.0,0.0
+spk01_noise_near_normal_S10.wav,test_cond,noise,bu şiirin anlamını bana açıklar mısın,bu şiirin anlamını bana açıklar mısın,0.0,0.0
+spk01_clean_far_normal_S11.wav,test_cond,clean,küçük kedi pencerenin önünde uyuyor,küçük kedi pencerenin önünde uyuyor,0.0,0.0
+spk01_clean_far_normal_S12.wav,test_cond,clean,öğretmen sınıfta yeni bir konu anlattı,öğretmen sınıfta yeni bir konu anlattı,0.0,0.0
+spk01_clean_far_normal_S13.wav,test_cond,clean,şehir merkezinde trafik çok yoğundu,şehir merkezinde trafik çok yoğundu,0.0,0.0
+spk01_clean_far_normal_S14.wav,test_cond,clean,gece boyunca ince bir yağmur yağdı,gece boyunca ince bir yağmur yağdı,0.0,0.0
+spk01_clean_far_normal_S15.wav,test_cond,clean,kardeşim bana güzel bir kitap hediye etti,kardeşim bana güzel bir kitap hediye etti,0.0,0.0
+spk01_clean_far_normal_S16.wav,test_cond,clean,mutfağın ışığını açık bırakmışsın,mutfağın ışığını açık bırakmışsın,0.0,0.0
+spk01_clean_far_normal_S17.wav,test_cond,clean,dün akşam ailecek güzel bir yemek yedik,dün akşam ailecek güzel bir yemek yedik,0.0,0.0
+spk01_clean_far_normal_S18.wav,test_cond,clean,bu yolu takip edersen müzeye ulaşırsın,bu yolu takip edersen müzeye ulaşırsın,0.0,0.0
+spk01_clean_far_normal_S19.wav,test_cond,clean,yaz tatilinde köye gitmeyi planlıyoruz,yaz tatilinde köye gitmeyi planlıyoruz,0.0,0.0
+spk01_clean_far_normal_S20.wav,test_cond,clean,sesimi duyabiliyor musun biraz daha yaklaş,sesimi duyabiliyor musun biraz daha yaklaş,0.0,0.0
+spk01_clean_near_slow_S21.wav,test_cond,clean,küçük bir hata büyük sorunlara yol açabilir,küçük bir hata büyük sorunlara yol açabilir,0.0,0.0
+spk01_clean_near_slow_S22.wav,test_cond,clean,çocuklar parkta neşeyle koşuyordu,çocuklar parkta neşeyle koşuyordu,0.0,0.0
+spk01_clean_near_slow_S23.wav,test_cond,clean,öğle yemeğinde sıcak bir çorba içtim,bu öğle yemeğinde sıcak bir çorba içtim,0.08333333333333333,0.16666666666666666
+spk01_clean_near_slow_S24.wav,test_cond,clean,şemsiyeni yanına al yağmur yağabilir,şemsiyeni yanına al yağmur yağabilir,0.0,0.0
+spk01_clean_near_slow_S25.wav,test_cond,clean,güzel bir gelecek için çok çalışmalıyız,güzel bir gelecek için çok çalışmalıyız,0.0,0.0
+spk01_clean_near_slow_S26.wav,test_cond,clean,bu şarkının sözleri çok anlamlıymış,bu şarkının sözleri çok anlamlıymış,0.0,0.0
+spk01_clean_near_slow_S27.wav,test_cond,clean,kırlangıçlar baharın gelişini müjdeliyor,kırlangıçlar baharın gelişini müjdeliyor,0.0,0.0
+spk01_clean_near_slow_S28.wav,test_cond,clean,öğrenciler sınav için sabırla çalıştı,öğrenciler sınav için sabırla çalıştı,0.0,0.0
+spk01_clean_near_slow_S29.wav,test_cond,clean,ıhlamur çayı boğaz ağrısına iyi gelir,ıhlamur çayı boğaz ağrısına iyi gelir,0.0,0.0
+spk01_clean_near_slow_S30.wav,test_cond,clean,şu ağacın gölgesinde biraz dinlenelim,şu ağacın gölgesinde biraz dinlenelim,0.0,0.0
+spk01_clean_near_fast_S31.wav,test_cond,clean,yağmurdan sonra toprak mis gibi kokuyordu,yağmurdan sonra toprakmış gibi kokuyordu,0.07317073170731707,0.3333333333333333
+spk01_clean_near_fast_S32.wav,test_cond,clean,küçük bir çocuk annesine el salladı,küçük bir çocuk annesine el salladı,0.0,0.0
+spk01_clean_near_fast_S33.wav,test_cond,clean,üzümleri sepete özenle yerleştirdik,üzümleri sepete özenle yerleştirdik,0.0,0.0
+spk01_clean_near_fast_S34.wav,test_cond,clean,gökyüzünde süzülen kuşları izliyorduk,gökyüzünde süzülen kuşları izliyorduk,0.0,0.0
+spk01_clean_near_fast_S35.wav,test_cond,clean,şiir yazmak sabır ve hayal gücü ister,şiir yazmak sabır ve hayal gücü ister,0.0,0.0
+spk01_clean_near_fast_S36.wav,test_cond,clean,öğleden sonra hava aniden soğudu,öğleden sonra hava aynen soğudu,0.09375,0.2
+spk01_clean_near_fast_S37.wav,test_cond,clean,çalışma masamın üstü dağınık görünüyor,çalışma masamın üstü dolanık görünüyor,0.07894736842105263,0.2
+spk01_clean_near_fast_S38.wav,test_cond,clean,jandarma köy yolunda nöbet tutuyordu,yandarma köy yolunda nöbet tutuyordu,0.027777777777777776,0.2
+spk01_clean_near_fast_S39.wav,test_cond,clean,güzel kokular mutfağa yayılmıştı,güzel kokular mutfağı yayılmıştı,0.03125,0.25
+spk01_clean_near_fast_S40.wav,test_cond,clean,sözlerini dikkatle dinledim ve not aldım,sözlerini dikkatle dinledim ve not aldım,0.0,0.0
+spk03_clean_near_normal_S01.wav,test,clean,bugün hava çok güzel ve açık,bugün hava çok güzel ve açık,0.0,0.0
+spk03_clean_near_normal_S02.wav,test,clean,küçük çocuk bahçede futbol oynuyor,küçük çocuk bahçede futbol oynuyor,0.0,0.0
+spk03_clean_near_normal_S03.wav,test,clean,şu karşıdaki evin kapısı açık kalmış,şu karşıdaki evin kapısı açık kalmış,0.0,0.0
+spk03_clean_near_normal_S04.wav,test,clean,öğleden sonra kütüphaneye gideceğiz,öğleden sonra kütüphaneye gideceğiz,0.0,0.0
+spk03_clean_near_normal_S05.wav,test,clean,gözlerini kapat ve derin bir nefes al,gözlerini kapat ve derin bir nefes al,0.0,0.0
+spk03_clean_near_normal_S06.wav,test,clean,istanbul a giden tren biraz gecikti,istanbul a giden tren biraz gecikti,0.0,0.0
+spk03_clean_near_normal_S07.wav,test,clean,sabah kahvaltıda peynir ve zeytin yedim,sabah kahvaltıda peynir ve zeytin yedim,0.0,0.0
+spk03_clean_near_normal_S08.wav,test,clean,çiçekleri her gün düzenli olarak sula,çiçekleri her gün düzenli olarak sula,0.0,0.0
+spk03_clean_near_normal_S09.wav,test,clean,yarın sabah erken kalkmamız gerekiyor,yarın sabah erken kalkmamız gerekiyor,0.0,0.0
+spk03_clean_near_normal_S10.wav,test,clean,bu şiirin anlamını bana açıklar mısın,bu şiirin anlamını bana açıklar mısın,0.0,0.0
+spk03_clean_near_normal_S11.wav,test,clean,küçük kedi pencerenin önünde uyuyor,küçük kedi pencerenin önünde uyuyor,0.0,0.0
+spk03_clean_near_normal_S12.wav,test,clean,öğretmen sınıfta yeni bir konu anlattı,öğretmen sınıfta yeni bir konu anlattı,0.0,0.0
+spk03_clean_near_normal_S13.wav,test,clean,şehir merkezinde trafik çok yoğundu,şehir merkezinde trafik çok yoğundu,0.0,0.0
+spk03_clean_near_normal_S14.wav,test,clean,gece boyunca ince bir yağmur yağdı,gece boyunca ince bir yağmur yağdı,0.0,0.0
+spk03_clean_near_normal_S15.wav,test,clean,kardeşim bana güzel bir kitap hediye etti,kardeşim bana güzel bir kitap hediye etti,0.0,0.0
+spk03_clean_near_normal_S16.wav,test,clean,mutfağın ışığını açık bırakmışsın,mutfağın ışığını açık bırakmışsın,0.0,0.0
+spk03_clean_near_normal_S17.wav,test,clean,dün akşam ailecek güzel bir yemek yedik,dün akşam ailecek güzel bir yemek yedik,0.0,0.0
+spk03_clean_near_normal_S18.wav,test,clean,bu yolu takip edersen müzeye ulaşırsın,bu yolu takip edersen müzeye ulaşırsın,0.0,0.0
+spk03_clean_near_normal_S19.wav,test,clean,yaz tatilinde köye gitmeyi planlıyoruz,yaz tatilinde köye gitmeyi planlıyoruz,0.0,0.0
+spk03_clean_near_normal_S20.wav,test,clean,sesimi duyabiliyor musun biraz daha yaklaş,sesimi duyabiliyor musun biraz daha yaklaş,0.0,0.0
+spk03_clean_near_normal_S21.wav,test,clean,küçük bir hata büyük sorunlara yol açabilir,küçük bir hata büyük sorunlara yol açabilir,0.0,0.0
+spk03_clean_near_normal_S22.wav,test,clean,çocuklar parkta neşeyle koşuyordu,çocuklar parktan ışığıyla koşuyordu,0.21212121212121213,0.5
+spk03_clean_near_normal_S23.wav,test,clean,öğle yemeğinde sıcak bir çorba içtim,öğle yemeğinde sıcak bir çorba içtim,0.0,0.0
+spk03_clean_near_normal_S24.wav,test,clean,şemsiyeni yanına al yağmur yağabilir,şemsiyeni yanına al yağmur yağabilir,0.0,0.0
+spk03_clean_near_normal_S25.wav,test,clean,güzel bir gelecek için çok çalışmalıyız,güzel bir gelecek için çok çalışmalıyız,0.0,0.0
+spk03_clean_near_normal_S26.wav,test,clean,bu şarkının sözleri çok anlamlıymış,bu şarkının sözleri çok anlamlıymış,0.0,0.0
+spk03_clean_near_normal_S27.wav,test,clean,kırlangıçlar baharın gelişini müjdeliyor,kırlangıçlar baharın gelişini müjdeliyor,0.0,0.0
+spk03_clean_near_normal_S28.wav,test,clean,öğrenciler sınav için sabırla çalıştı,öğrenciler sınav için sabırla çalıştı,0.0,0.0
+spk03_clean_near_normal_S29.wav,test,clean,ıhlamur çayı boğaz ağrısına iyi gelir,ıhlamur çayı boğaz ağrısına iyi gelir,0.0,0.0
+spk03_clean_near_normal_S30.wav,test,clean,şu ağacın gölgesinde biraz dinlenelim,şu ağacın gölgesinde biraz dinlenelim,0.0,0.0
+spk03_clean_near_normal_S31.wav,test,clean,yağmurdan sonra toprak mis gibi kokuyordu,yağmurdan sonra toprak mis gibi kokuyordu,0.0,0.0
+spk03_clean_near_normal_S32.wav,test,clean,küçük bir çocuk annesine el salladı,küçük bir çocuk annesine el salladı,0.0,0.0
+spk03_clean_near_normal_S33.wav,test,clean,üzümleri sepete özenle yerleştirdik,üzümleri sepete özenle yerleştirdik,0.0,0.0
+spk03_clean_near_normal_S34.wav,test,clean,gökyüzünde süzülen kuşları izliyorduk,gökyüzünde süzülen kuşları izliyorduk,0.0,0.0
+spk03_clean_near_normal_S35.wav,test,clean,şiir yazmak sabır ve hayal gücü ister,şiir yazmak sabır ve hayal gücü ister,0.0,0.0
+spk03_clean_near_normal_S36.wav,test,clean,öğleden sonra hava aniden soğudu,öğleden sonra hava aniden soğudu,0.0,0.0
+spk03_clean_near_normal_S37.wav,test,clean,çalışma masamın üstü dağınık görünüyor,çalışma masamın üstü dağınık görünüyor,0.0,0.0
+spk03_clean_near_normal_S38.wav,test,clean,jandarma köy yolunda nöbet tutuyordu,jandarma köy yolunda nöbet tutuyordu,0.0,0.0
+spk03_clean_near_normal_S39.wav,test,clean,güzel kokular mutfağa yayılmıştı,güzel kokular mutfağa yayılmıştı,0.0,0.0
+spk03_clean_near_normal_S40.wav,test,clean,sözlerini dikkatle dinledim ve not aldım,sözlerini dikkatle dinledim ve not aldım,0.0,0.0
+spk03_noise_near_normal_S01.wav,test_cond,noise,bugün hava çok güzel ve açık,bugün hava çok güzel ve açık,0.0,0.0
+spk03_noise_near_normal_S02.wav,test_cond,noise,küçük çocuk bahçede futbol oynuyor,küçük çocuk bahçede futbol oynuyor,0.0,0.0
+spk03_noise_near_normal_S03.wav,test_cond,noise,şu karşıdaki evin kapısı açık kalmış,şu karşıdaki evin kapısı açık kalmış,0.0,0.0
+spk03_noise_near_normal_S04.wav,test_cond,noise,öğleden sonra kütüphaneye gideceğiz,öğleden sonra kütüphaneye gideceğiz,0.0,0.0
+spk03_noise_near_normal_S05.wav,test_cond,noise,gözlerini kapat ve derin bir nefes al,gözlerini kapat ve derin bir nefes al,0.0,0.0
+spk03_noise_near_normal_S06.wav,test_cond,noise,istanbul a giden tren biraz gecikti,istanbul a giden tren biraz gecikti,0.0,0.0
+spk03_noise_near_normal_S07.wav,test_cond,noise,sabah kahvaltıda peynir ve zeytin yedim,sabah kahvaltıda peynir ve zeytin yedim,0.0,0.0
+spk03_noise_near_normal_S08.wav,test_cond,noise,çiçekleri her gün düzenli olarak sula,çiçekleri her gün düzenli olarak sula,0.0,0.0
+spk03_noise_near_normal_S09.wav,test_cond,noise,yarın sabah erken kalkmamız gerekiyor,yarın sabah erken kalkmamız gerekiyor,0.0,0.0
+spk03_noise_near_normal_S10.wav,test_cond,noise,bu şiirin anlamını bana açıklar mısın,bu şiirin anlamını bana açıklar mısın,0.0,0.0
+spk03_unseen_near_normal_S41.wav,test_unseen,unseen,fabrikada yeni makineler çalışmaya başladı,fabrikada yeni makineler çalışmaya başladı,0.0,0.0
+spk03_unseen_near_normal_S42.wav,test_unseen,unseen,jüri yarışmanın sonuçlarını açıkladı,jüri yarışmanın sonuçlarını açıkladı,0.0,0.0
+spk03_unseen_near_normal_S43.wav,test_unseen,unseen,vapur iskeleye yavaşça yanaştı,vapur iskeleye yavaşça yanaştı,0.0,0.0
+spk03_unseen_near_normal_S44.wav,test_unseen,unseen,çocuklar uçurtmayı gökyüzüne saldı,çocuklar uçurtmayı gökyüzüne saldı,0.0,0.0
+spk03_unseen_near_normal_S45.wav,test_unseen,unseen,şoför otobüsü dikkatli kullandı,şoför otobüsü dikkatli kullandı,0.0,0.0
+spk03_unseen_near_normal_S46.wav,test_unseen,unseen,öğrenciler projeyi birlikte hazırladı,öğrenciler projeyi birlikte hazırladı,0.0,0.0
+spk03_unseen_near_normal_S47.wav,test_unseen,unseen,akşam yemeğinde balık ve salata vardı,akşam yemeğinde balık ve salata vardı,0.0,0.0
+spk03_unseen_near_normal_S48.wav,test_unseen,unseen,kütüphanede sessiz olmamız gerekiyor,kütüphanede sessiz olmamız gerekiyor,0.0,0.0
+spk03_unseen_near_normal_S49.wav,test_unseen,unseen,bu haberi duyunca hepimiz şaşırdık,bu haberi duyunca hepimiz şaşırdık,0.0,0.0
+spk03_unseen_near_normal_S50.wav,test_unseen,unseen,jandarma yolu trafiğe kapattı,jandarma yolu trafiğe kapattı,0.0,0.0
+spk03_unseen_near_normal_S51.wav,test_unseen,unseen,vitrindeki elbiseler çok şık görünüyor,vitrindeki elbiseler çok şık görünüyor,0.0,0.0
+spk03_unseen_near_normal_S52.wav,test_unseen,unseen,doğayı korumak hepimizin görevidir,doğayı korumak hepimizin görevidir,0.0,0.0
+spk03_unseen_near_normal_S53.wav,test_unseen,unseen,telefonun şarjı bitmek üzereydi,telefonun şarjı bitmek üzereydi,0.0,0.0
+spk03_unseen_near_normal_S54.wav,test_unseen,unseen,kahveyi sütle içmeyi tercih ediyorum,kahveyi sütle içmeyi tercih ediyorum,0.0,0.0
+spk03_unseen_near_normal_S55.wav,test_unseen,unseen,yaşlı adam bankta gazete okuyordu,yaşlı adam bankta gazete okuyordu,0.0,0.0
+spk03_unseen_near_normal_S56.wav,test_unseen,unseen,sınav sonuçları yarın açıklanacak,sınav sonuçları yarın açıklanacak,0.0,0.0
+spk03_unseen_near_normal_S57.wav,test_unseen,unseen,bu sorunun çözümü sanıldığından kolay,bu sorunun çözümü sanıldığından kolay,0.0,0.0
+spk03_unseen_near_normal_S58.wav,test_unseen,unseen,havaalanına gitmek için erken çıktık,havaalanına gitmek için erken çıktık,0.0,0.0
+spk03_unseen_near_normal_S59.wav,test_unseen,unseen,komşumuz bahçesine güller dikti,komşumuz bahçesine güller dikti,0.0,0.0
+spk03_unseen_near_normal_S60.wav,test_unseen,unseen,yeni telefonu dün akşam kurdum,yeni telefonu dün akşam kurdum,0.0,0.0

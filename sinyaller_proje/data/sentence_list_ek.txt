@@ -1,0 +1,20 @@
+S41	Fabrikada yeni makineler çalışmaya başladı.
+S42	Jüri yarışmanın sonuçlarını açıkladı.
+S43	Vapur iskeleye yavaşça yanaştı.
+S44	Çocuklar uçurtmayı gökyüzüne saldı.
+S45	Şoför otobüsü dikkatli kullandı.
+S46	Öğrenciler projeyi birlikte hazırladı.
+S47	Akşam yemeğinde balık ve salata vardı.
+S48	Kütüphanede sessiz olmamız gerekiyor.
+S49	Bu haberi duyunca hepimiz şaşırdık.
+S50	Jandarma yolu trafiğe kapattı.
+S51	Vitrindeki elbiseler çok şık görünüyor.
+S52	Doğayı korumak hepimizin görevidir.
+S53	Telefonun şarjı bitmek üzereydi.
+S54	Kahveyi sütle içmeyi tercih ediyorum.
+S55	Yaşlı adam bankta gazete okuyordu.
+S56	Sınav sonuçları yarın açıklanacak.
+S57	Bu sorunun çözümü sanıldığından kolay.
+S58	Havaalanına gitmek için erken çıktık.
+S59	Komşumuz bahçesine güller dikti.
+S60	Yeni telefonu dün akşam kurdum.

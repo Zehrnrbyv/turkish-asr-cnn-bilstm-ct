@@ -1,0 +1,11 @@
+torch>=2.5
+torchaudio>=2.5
+numpy
+scipy
+matplotlib
+pandas
+soundfile
+sounddevice
+jiwer
+datasets
+transformers

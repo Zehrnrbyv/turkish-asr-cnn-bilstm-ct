@@ -1,0 +1,35 @@
+Cumle sayisi: 40
+Toplam kelime: 218 | cumle basi ort 5.5, min 4, max 7
+
+Harf frekanslari (azdan coga):
+  j : 2
+  f : 6
+  v : 10
+  p : 11
+  c : 15
+  h : 15
+  ö : 16
+  ğ : 21
+  g : 24
+  ş : 25
+  z : 27
+  ç : 28
+  b : 36
+  s : 36
+  ü : 36
+  t : 37
+  o : 39
+  m : 40
+  d : 44
+  u : 45
+  y : 54
+  ı : 62
+  k : 68
+  l : 73
+  r : 81
+  n : 89
+  i : 98
+  e : 113
+  a : 134
+
+HIC gecmeyen: yok

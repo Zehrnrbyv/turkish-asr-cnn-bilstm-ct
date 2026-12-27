@@ -1,0 +1,53 @@
+# Agent / IDE / Python artifacts
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Large binary audio, model, and cache formats
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.aac
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.parquet
+*.zip
+
+# Course lecture slides and local scratch files
+ders00 (1).pdf
+ders00_(1).txt
+ders01 (1).pdf
+ders01_(1).txt
+map_ders00.txt
+map_ders01.txt
+sheet_ders01_125_185.png
+sheet_laplace.png
+hoca_profil.txt
+00-Crash-Course-NumPy (1).zip
+WhatsApp Audio *.mp4
+rapor_calisma/preview.pdf
+
+# Large/local-path project directories & logs
+sinyaller_proje/data/raw/
+sinyaller_proje/data/processed/
+sinyaller_proje/results/cache/
+sinyaller_proje/results/checkpoints/
+sinyaller_proje/results/cv_ft/
+sinyaller_proje/results/finetune/
+sinyaller_proje/results/scratch31h/
+sinyaller_proje/results/short_ft/
+sinyaller_proje/results/sanity/
+sinyaller_proje/results/smoke/
+sinyaller_proje/results/*.log
+sinyaller_proje/results/*.err
+sinyaller_proje/results/*.pid
+sinyaller_proje/results/tmp_*.csv
+sinyaller_proje/results/ingest_*mapping.csv
+sinyaller_proje/results/cv_parquet_paths.txt

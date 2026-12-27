@@ -1,0 +1,51 @@
+﻿dosya,split,kosul,snr,ref,hyp,cer,wer
+spk02_clean_near_normal_S01.wav,val,clean,,bugün hava çok güzel ve açık,gün olaçok üz akik,0.5,1.0
+spk02_clean_near_normal_S02.wav,val,clean,,küçük çocuk bahçede futbol oynuyor,ktıkta bahçedanlı,0.7058823529411765,1.0
+spk02_clean_near_normal_S03.wav,val,clean,,şu karşıdaki evin kapısı açık kalmış,kadar kapsaçi kalır,0.5555555555555556,1.0
+spk02_clean_near_normal_S04.wav,val,clean,,öğleden sonra kütüphaneye gideceğiz,alan sonraki bana gideceğiz,0.4,0.75
+spk02_clean_near_normal_S05.wav,val,clean,,gözlerini kapat ve derin bir nefes al,tında kapat ve derin bunu nafaal,0.43243243243243246,0.5714285714285714
+spk02_clean_near_normal_S06.wav,val,clean,,istanbul a giden tren biraz gecikti,stanbul a giden dıran biraz gecikti,0.11428571428571428,0.3333333333333333
+spk02_clean_near_normal_S07.wav,val,clean,,sabah kahvaltıda peynir ve zeytin yedim,sabakalı da eğilir mezeyedi,0.48717948717948717,1.0
+spk02_clean_near_normal_S08.wav,val,clean,,çiçekleri her gün düzenli olarak sula,içinde ve her gün düzenli olarak suna,0.21621621621621623,0.5
+spk02_clean_near_normal_S09.wav,val,clean,,yarın sabah erken kalkmamız gerekiyor,yarın sabah erken kalkmanız gerekiyor,0.02702702702702703,0.2
+spk02_clean_near_normal_S10.wav,val,clean,,bu şiirin anlamını bana açıklar mısın,bu şehrin anlamına bana çıkarımın,0.21621621621621623,0.6666666666666666
+spk02_clean_near_normal_S11.wav,val,clean,,küçük kedi pencerenin önünde uyuyor,küçük kedi nerinin mümdyor,0.34285714285714286,0.6
+spk02_clean_near_normal_S12.wav,val,clean,,öğretmen sınıfta yeni bir konu anlattı,öğretmenin de yeni bir konumlattı,0.2631578947368421,0.6666666666666666
+spk02_clean_near_normal_S13.wav,val,clean,,şehir merkezinde trafik çok yoğundu,şehir merkezinde trafik çok yoğundu,0.0,0.0
+spk02_clean_near_normal_S14.wav,val,clean,,gece boyunca ince bir yağmur yağdı,gece boyunca ince bir yağmur yağdı,0.0,0.0
+spk02_clean_near_normal_S15.wav,val,clean,,kardeşim bana güzel bir kitap hediye etti,kardeşim bana güzel bir tabii de etti,0.1951219512195122,0.2857142857142857
+spk02_clean_near_normal_S16.wav,val,clean,,mutfağın ışığını açık bırakmışsın,mutfağın ışı açık bırakmıştı,0.18181818181818182,0.5
+spk02_clean_near_normal_S17.wav,val,clean,,dün akşam ailecek güzel bir yemek yedik,dün akşamaygeck zel bir yeni gidik,0.28205128205128205,0.7142857142857143
+spk02_clean_near_normal_S18.wav,val,clean,,bu yolu takip edersen müzeye ulaşırsın,bu dakine derseniz olaşırsın,0.42105263157894735,0.8333333333333334
+spk02_clean_near_normal_S19.wav,val,clean,,yaz tatilinde köye gitmeyi planlıyoruz,astane kendine lamıyoru,0.5263157894736842,1.0
+spk02_clean_near_normal_S20.wav,val,clean,,sesimi duyabiliyor musun biraz daha yaklaş,sesimi duyabilirsin biraz da atla,0.2619047619047619,0.6666666666666666
+spk02_clean_near_normal_S21.wav,val,clean,,küçük bir hata büyük sorunlara yol açabilir,küçük bir da büyük sorunlara yola çalı,0.20930232558139536,0.42857142857142855
+spk02_clean_near_normal_S22.wav,val,clean,,çocuklar parkta neşeyle koşuyordu,çocukları artan neşeyle koşuyordu,0.12121212121212122,0.5
+spk02_clean_near_normal_S23.wav,val,clean,,öğle yemeğinde sıcak bir çorba içtim,öyleyemeyinde çacak bir çorbaıştı,0.2777777777777778,0.8333333333333334
+spk02_clean_near_normal_S24.wav,val,clean,,şemsiyeni yanına al yağmur yağabilir,esinin yanına al yağmur yağmalir,0.2222222222222222,0.4
+spk02_clean_near_normal_S25.wav,val,clean,,güzel bir gelecek için çok çalışmalıyız,güzel gelecek için çok çalışmalaı,0.1794871794871795,0.3333333333333333
+spk02_clean_near_normal_S26.wav,val,clean,,bu şarkının sözleri çok anlamlıymış,bu şarkı szri çok anlamlı,0.2857142857142857,0.6
+spk02_clean_near_normal_S27.wav,val,clean,,kırlangıçlar baharın gelişini müjdeliyor,kullandılar bağrın değil mi geliyor,0.375,1.25
+spk02_clean_near_normal_S28.wav,val,clean,,öğrenciler sınav için sabırla çalıştı,öğrenciler sunan için savurla çalıştı,0.10810810810810811,0.4
+spk02_clean_near_normal_S29.wav,val,clean,,ıhlamur çayı boğaz ağrısına iyi gelir,lama çayı bazı arasına geldi,0.40540540540540543,0.8333333333333334
+spk02_clean_near_normal_S30.wav,val,clean,,şu ağacın gölgesinde biraz dinlenelim,sinden gesinde biraz dinlemeli,0.35135135135135137,0.8
+spk02_clean_near_normal_S31.wav,val,clean,,yağmurdan sonra toprak mis gibi kokuyordu,yanlıdan sonra toprak migiiktuyordu,0.24390243902439024,0.6666666666666666
+spk02_clean_near_normal_S32.wav,val,clean,,küçük bir çocuk annesine el salladı,üçük bir çocuk annesine alamadı,0.17142857142857143,0.5
+spk02_clean_near_normal_S33.wav,val,clean,,üzümleri sepete özenle yerleştirdik,imleri sepete özenle yerleştirdi,0.11428571428571428,0.5
+spk02_clean_near_normal_S34.wav,val,clean,,gökyüzünde süzülen kuşları izliyorduk,gökyüzünde süzülen kuşları izliyorduk,0.0,0.0
+spk02_clean_near_normal_S35.wav,val,clean,,şiir yazmak sabır ve hayal gücü ister,er yazmak sabır ve haregediitr,0.35135135135135137,0.5714285714285714
+spk02_clean_near_normal_S36.wav,val,clean,,öğleden sonra hava aniden soğudu,lde sonra haneden sonu,0.375,0.8
+spk02_clean_near_normal_S37.wav,val,clean,,çalışma masamın üstü dağınık görünüyor,çalışma masanın üstü dalık görünüyor,0.10526315789473684,0.4
+spk02_clean_near_normal_S38.wav,val,clean,,jandarma köy yolunda nöbet tutuyordu,andarma keyılından daha kütüyordu,0.4166666666666667,1.0
+spk02_clean_near_normal_S39.wav,val,clean,,güzel kokular mutfağa yayılmıştı,üzel kokular ta yalmıştı,0.25,0.75
+spk02_clean_near_normal_S40.wav,val,clean,,sözlerini dikkatle dinledim ve not aldım,sözlerine dikkat edilerin endamım,0.325,1.0
+spk02_noise_near_normal_S01.wav,val,noise,,bugün hava çok güzel ve açık,gün ava çok alaçk,0.42857142857142855,0.8333333333333334
+spk02_noise_near_normal_S02.wav,val,noise,,küçük çocuk bahçede futbol oynuyor,küçük çocuk batıda o,0.5,0.6
+spk02_noise_near_normal_S03.wav,val,noise,,şu karşıdaki evin kapısı açık kalmış,kastakirin kapı açık kalm,0.3888888888888889,0.8333333333333334
+spk02_noise_near_normal_S04.wav,val,noise,,öğleden sonra kütüphaneye gideceğiz,öyledi sanat bana değil,0.5428571428571428,1.0
+spk02_noise_near_normal_S05.wav,val,noise,,gözlerini kapat ve derin bir nefes al,erini kapamaz,0.7027027027027027,1.0
+spk02_noise_near_normal_S06.wav,val,noise,,istanbul a giden tren biraz gecikti,istan a göndere biraz d,0.45714285714285713,0.6666666666666666
+spk02_noise_near_normal_S07.wav,val,noise,,sabah kahvaltıda peynir ve zeytin yedim,ama hah ılurdh,0.7948717948717948,1.0
+spk02_noise_near_normal_S08.wav,val,noise,,çiçekleri her gün düzenli olarak sula,esi halde yeni ,0.7567567567567568,1.0
+spk02_noise_near_normal_S09.wav,val,noise,,yarın sabah erken kalkmamız gerekiyor,ları saba artan alanları,0.5675675675675675,1.0
+spk02_noise_near_normal_S10.wav,val,noise,,bu şiirin anlamını bana açıklar mısın,u sırlanmanına atlama,0.5945945945945946,1.0

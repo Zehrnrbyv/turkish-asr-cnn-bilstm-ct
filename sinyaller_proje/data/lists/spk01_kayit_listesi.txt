@@ -1,0 +1,91 @@
+# spk01 kayit listesi (80 klip)
+
+=== TEMEL - sessiz oda, yakin mikrofon, normal hiz  (40 klip) ===
+spk01_clean_near_normal_S01.wav | Bugün hava çok güzel ve açık.
+spk01_clean_near_normal_S02.wav | Küçük çocuk bahçede futbol oynuyor.
+spk01_clean_near_normal_S03.wav | Şu karşıdaki evin kapısı açık kalmış.
+spk01_clean_near_normal_S04.wav | Öğleden sonra kütüphaneye gideceğiz.
+spk01_clean_near_normal_S05.wav | Gözlerini kapat ve derin bir nefes al.
+spk01_clean_near_normal_S06.wav | İstanbul'a giden tren biraz gecikti.
+spk01_clean_near_normal_S07.wav | Sabah kahvaltıda peynir ve zeytin yedim.
+spk01_clean_near_normal_S08.wav | Çiçekleri her gün düzenli olarak sula.
+spk01_clean_near_normal_S09.wav | Yarın sabah erken kalkmamız gerekiyor.
+spk01_clean_near_normal_S10.wav | Bu şiirin anlamını bana açıklar mısın?
+spk01_clean_near_normal_S11.wav | Küçük kedi pencerenin önünde uyuyor.
+spk01_clean_near_normal_S12.wav | Öğretmen sınıfta yeni bir konu anlattı.
+spk01_clean_near_normal_S13.wav | Şehir merkezinde trafik çok yoğundu.
+spk01_clean_near_normal_S14.wav | Gece boyunca ince bir yağmur yağdı.
+spk01_clean_near_normal_S15.wav | Kardeşim bana güzel bir kitap hediye etti.
+spk01_clean_near_normal_S16.wav | Mutfağın ışığını açık bırakmışsın.
+spk01_clean_near_normal_S17.wav | Dün akşam ailecek güzel bir yemek yedik.
+spk01_clean_near_normal_S18.wav | Bu yolu takip edersen müzeye ulaşırsın.
+spk01_clean_near_normal_S19.wav | Yaz tatilinde köye gitmeyi planlıyoruz.
+spk01_clean_near_normal_S20.wav | Sesimi duyabiliyor musun, biraz daha yaklaş.
+spk01_clean_near_normal_S21.wav | Küçük bir hata büyük sorunlara yol açabilir.
+spk01_clean_near_normal_S22.wav | Çocuklar parkta neşeyle koşuyordu.
+spk01_clean_near_normal_S23.wav | Öğle yemeğinde sıcak bir çorba içtim.
+spk01_clean_near_normal_S24.wav | Şemsiyeni yanına al, yağmur yağabilir.
+spk01_clean_near_normal_S25.wav | Güzel bir gelecek için çok çalışmalıyız.
+spk01_clean_near_normal_S26.wav | Bu şarkının sözleri çok anlamlıymış.
+spk01_clean_near_normal_S27.wav | Kırlangıçlar baharın gelişini müjdeliyor.
+spk01_clean_near_normal_S28.wav | Öğrenciler sınav için sabırla çalıştı.
+spk01_clean_near_normal_S29.wav | Ihlamur çayı boğaz ağrısına iyi gelir.
+spk01_clean_near_normal_S30.wav | Şu ağacın gölgesinde biraz dinlenelim.
+spk01_clean_near_normal_S31.wav | Yağmurdan sonra toprak mis gibi kokuyordu.
+spk01_clean_near_normal_S32.wav | Küçük bir çocuk annesine el salladı.
+spk01_clean_near_normal_S33.wav | Üzümleri sepete özenle yerleştirdik.
+spk01_clean_near_normal_S34.wav | Gökyüzünde süzülen kuşları izliyorduk.
+spk01_clean_near_normal_S35.wav | Şiir yazmak sabır ve hayal gücü ister.
+spk01_clean_near_normal_S36.wav | Öğleden sonra hava aniden soğudu.
+spk01_clean_near_normal_S37.wav | Çalışma masamın üstü dağınık görünüyor.
+spk01_clean_near_normal_S38.wav | Jandarma köy yolunda nöbet tutuyordu.
+spk01_clean_near_normal_S39.wav | Güzel kokular mutfağa yayılmıştı.
+spk01_clean_near_normal_S40.wav | Sözlerini dikkatle dinledim ve not aldım.
+
+=== GURULTU - fan/TV/pencere acik, normal hiz  (10 klip) ===
+spk01_noise_near_normal_S01.wav | Bugün hava çok güzel ve açık.
+spk01_noise_near_normal_S02.wav | Küçük çocuk bahçede futbol oynuyor.
+spk01_noise_near_normal_S03.wav | Şu karşıdaki evin kapısı açık kalmış.
+spk01_noise_near_normal_S04.wav | Öğleden sonra kütüphaneye gideceğiz.
+spk01_noise_near_normal_S05.wav | Gözlerini kapat ve derin bir nefes al.
+spk01_noise_near_normal_S06.wav | İstanbul'a giden tren biraz gecikti.
+spk01_noise_near_normal_S07.wav | Sabah kahvaltıda peynir ve zeytin yedim.
+spk01_noise_near_normal_S08.wav | Çiçekleri her gün düzenli olarak sula.
+spk01_noise_near_normal_S09.wav | Yarın sabah erken kalkmamız gerekiyor.
+spk01_noise_near_normal_S10.wav | Bu şiirin anlamını bana açıklar mısın?
+
+=== UZAK MIKROFON (~1 m)  (10 klip) ===
+spk01_clean_far_normal_S11.wav | Küçük kedi pencerenin önünde uyuyor.
+spk01_clean_far_normal_S12.wav | Öğretmen sınıfta yeni bir konu anlattı.
+spk01_clean_far_normal_S13.wav | Şehir merkezinde trafik çok yoğundu.
+spk01_clean_far_normal_S14.wav | Gece boyunca ince bir yağmur yağdı.
+spk01_clean_far_normal_S15.wav | Kardeşim bana güzel bir kitap hediye etti.
+spk01_clean_far_normal_S16.wav | Mutfağın ışığını açık bırakmışsın.
+spk01_clean_far_normal_S17.wav | Dün akşam ailecek güzel bir yemek yedik.
+spk01_clean_far_normal_S18.wav | Bu yolu takip edersen müzeye ulaşırsın.
+spk01_clean_far_normal_S19.wav | Yaz tatilinde köye gitmeyi planlıyoruz.
+spk01_clean_far_normal_S20.wav | Sesimi duyabiliyor musun, biraz daha yaklaş.
+
+=== YAVAS konusma  (10 klip) ===
+spk01_clean_near_slow_S21.wav | Küçük bir hata büyük sorunlara yol açabilir.
+spk01_clean_near_slow_S22.wav | Çocuklar parkta neşeyle koşuyordu.
+spk01_clean_near_slow_S23.wav | Öğle yemeğinde sıcak bir çorba içtim.
+spk01_clean_near_slow_S24.wav | Şemsiyeni yanına al, yağmur yağabilir.
+spk01_clean_near_slow_S25.wav | Güzel bir gelecek için çok çalışmalıyız.
+spk01_clean_near_slow_S26.wav | Bu şarkının sözleri çok anlamlıymış.
+spk01_clean_near_slow_S27.wav | Kırlangıçlar baharın gelişini müjdeliyor.
+spk01_clean_near_slow_S28.wav | Öğrenciler sınav için sabırla çalıştı.
+spk01_clean_near_slow_S29.wav | Ihlamur çayı boğaz ağrısına iyi gelir.
+spk01_clean_near_slow_S30.wav | Şu ağacın gölgesinde biraz dinlenelim.
+
+=== HIZLI konusma  (10 klip) ===
+spk01_clean_near_fast_S31.wav | Yağmurdan sonra toprak mis gibi kokuyordu.
+spk01_clean_near_fast_S32.wav | Küçük bir çocuk annesine el salladı.
+spk01_clean_near_fast_S33.wav | Üzümleri sepete özenle yerleştirdik.
+spk01_clean_near_fast_S34.wav | Gökyüzünde süzülen kuşları izliyorduk.
+spk01_clean_near_fast_S35.wav | Şiir yazmak sabır ve hayal gücü ister.
+spk01_clean_near_fast_S36.wav | Öğleden sonra hava aniden soğudu.
+spk01_clean_near_fast_S37.wav | Çalışma masamın üstü dağınık görünüyor.
+spk01_clean_near_fast_S38.wav | Jandarma köy yolunda nöbet tutuyordu.
+spk01_clean_near_fast_S39.wav | Güzel kokular mutfağa yayılmıştı.
+spk01_clean_near_fast_S40.wav | Sözlerini dikkatle dinledim ve not aldım.

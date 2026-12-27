@@ -1,0 +1,51 @@
+﻿dosya,konusmaci,kosul,split,snr,ref,hyp,cer,wer
+spk01_noise_near_normal_S01.wav,spk01,noise,test_cond,,bugün hava çok güzel ve açık,bugün hava çok güzel ve açıkk,0.03571428571428571,0.16666666666666666
+spk01_noise_near_normal_S02.wav,spk01,noise,test_cond,,küçük çocuk bahçede futbol oynuyor,küçük çocuk bahçede futbol onuyor,0.029411764705882353,0.2
+spk01_noise_near_normal_S03.wav,spk01,noise,test_cond,,şu karşıdaki evin kapısı açık kalmış,şukalşi daki erin kapısı açık kalmış,0.1388888888888889,0.5
+spk01_noise_near_normal_S04.wav,spk01,noise,test_cond,,öğleden sonra kütüphaneye gideceğiz,öğleden sonraki tüplee gidecez,0.2571428571428571,0.75
+spk01_noise_near_normal_S05.wav,spk01,noise,test_cond,,gözlerini kapat ve derin bir nefes al,gözlerini kapat ve derin birlefese,0.13513513513513514,0.42857142857142855
+spk01_noise_near_normal_S06.wav,spk01,noise,test_cond,,istanbul a giden tren biraz gecikti,i stanbul a giden tren biraz gedikti,0.05714285714285714,0.5
+spk01_noise_near_normal_S07.wav,spk01,noise,test_cond,,sabah kahvaltıda peynir ve zeytin yedim,saban kalmatde helir ve zeytin yedim,0.23076923076923078,0.5
+spk01_noise_near_normal_S08.wav,spk01,noise,test_cond,,çiçekleri her gün düzenli olarak sula,çekleri her in düzenli olarak sula,0.10810810810810811,0.3333333333333333
+spk01_noise_near_normal_S09.wav,spk01,noise,test_cond,,yarın sabah erken kalkmamız gerekiyor,yabin saba erken kalkmanız gerekliyor,0.13513513513513514,0.8
+spk01_noise_near_normal_S10.wav,spk01,noise,test_cond,,bu şiirin anlamını bana açıklar mısın,bu şiyerin anlamını bana çıkarmışun,0.1891891891891892,0.5
+spk01_clean_far_normal_S11.wav,spk01,clean,test_cond,,küçük kedi pencerenin önünde uyuyor,çük kedin hencerelönde uyuyor,0.2857142857142857,0.8
+spk01_clean_far_normal_S12.wav,spk01,clean,test_cond,,öğretmen sınıfta yeni bir konu anlattı,öğrenmenzlıkta yeni bir kolunlantı,0.2631578947368421,0.6666666666666666
+spk01_clean_far_normal_S13.wav,spk01,clean,test_cond,,şehir merkezinde trafik çok yoğundu,şehir mecizinde trafik çok yödu,0.2,0.4
+spk01_clean_far_normal_S14.wav,spk01,clean,test_cond,,gece boyunca ince bir yağmur yağdı,gece muyve ince bir yağmur yardı,0.20588235294117646,0.3333333333333333
+spk01_clean_far_normal_S15.wav,spk01,clean,test_cond,,kardeşim bana güzel bir kitap hediye etti,kaldışunmanın güzel ve kitap ve diğetti,0.3902439024390244,0.7142857142857143
+spk01_clean_far_normal_S16.wav,spk01,clean,test_cond,,mutfağın ışığını açık bırakmışsın,rumutfoyameşim ç brakmisın,0.5757575757575758,1.0
+spk01_clean_far_normal_S17.wav,spk01,clean,test_cond,,dün akşam ailecek güzel bir yemek yedik,unan son anedi düzenli yemek yedim,0.48717948717948717,0.8571428571428571
+spk01_clean_far_normal_S18.wav,spk01,clean,test_cond,,bu yolu takip edersen müzeye ulaşırsın,yonu takip eden sen müze yolaşırsın,0.2631578947368421,1.0
+spk01_clean_far_normal_S19.wav,spk01,clean,test_cond,,yaz tatilinde köye gitmeyi planlıyoruz,yaz tatirinde köye gitmeyplanlıyoruz,0.07894736842105263,0.6
+spk01_clean_far_normal_S20.wav,spk01,clean,test_cond,,sesimi duyabiliyor musun biraz daha yaklaş,sesimdiyega sun azanaya göz,0.5714285714285714,1.0
+spk01_clean_near_slow_S21.wav,spk01,clean,test_cond,,küçük bir hata büyük sorunlara yol açabilir,küçük bir hata büyük sorunları bulaçabili,0.11627906976744186,0.42857142857142855
+spk01_clean_near_slow_S22.wav,spk01,clean,test_cond,,çocuklar parkta neşeyle koşuyordu,çocukla ha ta neşme kosuyordu,0.24242424242424243,1.25
+spk01_clean_near_slow_S23.wav,spk01,clean,test_cond,,öğle yemeğinde sıcak bir çorba içtim,öğle ymton öra içti,0.5555555555555556,0.8333333333333334
+spk01_clean_near_slow_S24.wav,spk01,clean,test_cond,,şemsiyeni yanına al yağmur yağabilir,semsini yanına al yalayöğmegiz,0.3888888888888889,0.6
+spk01_clean_near_slow_S25.wav,spk01,clean,test_cond,,güzel bir gelecek için çok çalışmalıyız,an yenecek in ko kanismanayz,0.5641025641025641,1.0
+spk01_clean_near_slow_S26.wav,spk01,clean,test_cond,,bu şarkının sözleri çok anlamlıymış,uşakın sözeyde ço anlamlaymız,0.34285714285714286,1.0
+spk01_clean_near_slow_S27.wav,spk01,clean,test_cond,,kırlangıçlar baharın gelişini müjdeliyor,kınlangiç tas aharün değişini müzdeliyo,0.275,1.25
+spk01_clean_near_slow_S28.wav,spk01,clean,test_cond,,öğrenciler sınav için sabırla çalıştı,öğrendinesunı üti sabırra calisti,0.40540540540540543,1.0
+spk01_clean_near_slow_S29.wav,spk01,clean,test_cond,,ıhlamur çayı boğaz ağrısına iyi gelir,ılımçee ğaz aaresıdamz,0.6216216216216216,1.0
+spk01_clean_near_slow_S30.wav,spk01,clean,test_cond,,şu ağacın gölgesinde biraz dinlenelim,syonu göngesinde banz i denenin,0.4864864864864865,1.0
+spk01_clean_near_fast_S31.wav,spk01,clean,test_cond,,yağmurdan sonra toprak mis gibi kokuyordu,yağmurdan santopak mikili kokuyordu,0.21951219512195122,0.6666666666666666
+spk01_clean_near_fast_S32.wav,spk01,clean,test_cond,,küçük bir çocuk annesine el salladı,küçük içöcükanesneye salladı,0.2857142857142857,0.6666666666666666
+spk01_clean_near_fast_S33.wav,spk01,clean,test_cond,,üzümleri sepete özenle yerleştirdik,üzüley sepete özelleyeleşdidik,0.22857142857142856,0.75
+spk01_clean_near_fast_S34.wav,spk01,clean,test_cond,,gökyüzünde süzülen kuşları izliyorduk,gökyüzünüsünden uçarı ziyordu,0.32432432432432434,1.0
+spk01_clean_near_fast_S35.wav,spk01,clean,test_cond,,şiir yazmak sabır ve hayal gücü ister,şi yazmak sabı ve mayer gündüster,0.2702702702702703,0.7142857142857143
+spk01_clean_near_fast_S36.wav,spk01,clean,test_cond,,öğleden sonra hava aniden soğudu,öreden sonra hamandan soydu,0.28125,0.8
+spk01_clean_near_fast_S37.wav,spk01,clean,test_cond,,çalışma masamın üstü dağınık görünüyor,çözmınasanın stuğunuk gönüyo,0.47368421052631576,1.0
+spk01_clean_near_fast_S38.wav,spk01,clean,test_cond,,jandarma köy yolunda nöbet tutuyordu,yonlarma köyollune bakkiyordu,0.4722222222222222,1.0
+spk01_clean_near_fast_S39.wav,spk01,clean,test_cond,,güzel kokular mutfağa yayılmıştı,düzenkoklar muto yeimüşdı,0.4375,1.0
+spk01_clean_near_fast_S40.wav,spk01,clean,test_cond,,sözlerini dikkatle dinledim ve not aldım,sözenin dikla denin edime notandım,0.325,1.0
+spk03_noise_near_normal_S01.wav,spk03,noise,test_cond,,bugün hava çok güzel ve açık,bugün hava çok güzalge açak,0.14285714285714285,0.5
+spk03_noise_near_normal_S02.wav,spk03,noise,test_cond,,küçük çocuk bahçede futbol oynuyor,küçük çocuk bahçede futa olar,0.23529411764705882,0.4
+spk03_noise_near_normal_S03.wav,spk03,noise,test_cond,,şu karşıdaki evin kapısı açık kalmış,şu karşı daki bin kapısı çık kanır,0.19444444444444445,0.8333333333333334
+spk03_noise_near_normal_S04.wav,spk03,noise,test_cond,,öğleden sonra kütüphaneye gideceğiz,öyleden sonrakkpaneye gidecer,0.2571428571428571,1.0
+spk03_noise_near_normal_S05.wav,spk03,noise,test_cond,,gözlerini kapat ve derin bir nefes al,gözleni kapatmelerin birle fesa,0.2972972972972973,1.0
+spk03_noise_near_normal_S06.wav,spk03,noise,test_cond,,istanbul a giden tren biraz gecikti,i stan da giden tren biraz gecikte,0.17142857142857143,0.6666666666666666
+spk03_noise_near_normal_S07.wav,spk03,noise,test_cond,,sabah kahvaltıda peynir ve zeytin yedim,saba kabatıda peyni ve zeytin yedin,0.15384615384615385,0.6666666666666666
+spk03_noise_near_normal_S08.wav,spk03,noise,test_cond,,çiçekleri her gün düzenli olarak sula,çiçeklere har in düzenli olarak sula,0.10810810810810811,0.5
+spk03_noise_near_normal_S09.wav,spk03,noise,test_cond,,yarın sabah erken kalkmamız gerekiyor,ya sa daha ken khakmeniz gerekiyor,0.35135135135135137,1.0
+spk03_noise_near_normal_S10.wav,spk03,noise,test_cond,,bu şiirin anlamını bana açıklar mısın,bu şerin anlamını bamaçıklarrsı,0.24324324324324326,0.6666666666666666
